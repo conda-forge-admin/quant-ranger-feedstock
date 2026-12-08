@@ -56,8 +56,7 @@ outputs:
       - python:
           imports:
             - quant_ranger
-          # conda-forge's zizmor ships no dist-info
-          pip_check: false
+          pip_check: true
           python_version:
             - ${{ python_min }}.*
             - '*'
